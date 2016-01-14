@@ -1,1 +1,6 @@
-Welcome to the web_starter_kit wiki!
+1. [Introducción](https://github.com/antoniorequenalorente/web_starter_kit/wiki/1.--Introducci%C3%B3n)
+2. [Requisitos](https://github.com/antoniorequenalorente/web_starter_kit/wiki/2.--Requisitos)
+3. [Instalación](https://github.com/antoniorequenalorente/web_starter_kit/wiki/3.--Instalaci%C3%B3n)
+4. [Estructura](https://github.com/antoniorequenalorente/web_starter_kit/wiki/4.--Estructura)
+5. [Base de datos](https://github.com/antoniorequenalorente/web_starter_kit/wiki/5.--Base-de-datos)
+6. [Estilos](https://github.com/antoniorequenalorente/web_starter_kit/wiki/6.--Estilos)
