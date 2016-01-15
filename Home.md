@@ -7,3 +7,4 @@ Está basado en el *framework PHP Slim*, que se emplea como controlador principa
 3. [Estructura](https://github.com/antoniorequenalorente/web_starter_kit/wiki/3.--Estructura)
 4. [Base de datos](https://github.com/antoniorequenalorente/web_starter_kit/wiki/4.--Base-de-datos)
 5. [Estilos](https://github.com/antoniorequenalorente/web_starter_kit/wiki/5.--Estilos)
+6. [Consideraciones](https://github.com/antoniorequenalorente/web_starter_kit/wiki/6.--Consideraciones)
